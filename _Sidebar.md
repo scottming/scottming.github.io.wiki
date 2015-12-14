@@ -1,3 +1,4 @@
 - [写作](writer)
 - 网路科学
 - Python
+- [风投艺术](capital)
